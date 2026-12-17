@@ -4,7 +4,7 @@
 
 **Sinh viên** Phạm Minh Tâm  
 **Mã sinh viên** 26023007  
-**Lớp** AI4
+**Lớp** K71A-AI4
 
 [Đọc notebook đã chạy](Week_7.ipynb) · [Xem báo cáo PDF](Bao_cao_Week_7.pdf)
 
@@ -25,19 +25,6 @@ Bài thực hành gồm 14 chương trình Python và phần thảo luận trang
 
 Tên bài theo Portal là **Week 7**. Trang bìa tài liệu và `README.txt` trong gói gốc ghi “Buổi 8”. Số trang dưới đây tính theo tệp PDF gồm 85 trang, kể cả bìa. Bài 01 và 02 giữ thứ tự tên tệp dù trang mã nguồn trong slide lần lượt là 22 và 21.
 
-## Chạy trên MacBook
-
-Có thể xem ngay mã và kết quả bằng cách mở notebook trên GitHub. Để chạy lại trên máy, tải và giải nén **cả dự án**. Dùng Python 3.12 như môi trường thử nghiệm. Trong Terminal, chuyển đến thư mục có `code/`, `data/` và notebook. Ví dụ, nếu giải nén trong Downloads và thư mục tên là `AI-Week-7_Pham_Minh_Tam_26023007_AI4`, chạy các lệnh sau.
-
-```bash
-cd ~/Downloads/AI-Week-7_Pham_Minh_Tam_26023007_AI4
-python3 --version
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-```
-
-Nếu tên thư mục khác, có thể gõ `cd ` (có dấu cách) rồi kéo thư mục từ Finder vào Terminal và nhấn Enter. Nếu máy cài nhiều phiên bản Python, có thể thay `python3` bằng `python3.12` khi tạo môi trường.
 
 ### Chạy một chương trình
 
